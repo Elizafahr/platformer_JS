@@ -1,0 +1,138 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     background: linear-gradient(45deg, #87CEEB, #1E90FF);
+     font-family: 'Arial', sans-serif;
+     overflow: hidden;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     height: 100vh;
+ }
+
+ #gameContainer {
+     position: relative;
+     width: 800px;
+     height: 500px;
+     border: 4px solid #2F4F4F;
+     border-radius: 10px;
+     overflow: hidden;
+     box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+ }
+
+ #gameCanvas {
+     background: linear-gradient(180deg, #87CEEB 0%, #98FB98 100%);
+     display: block;
+ }
+
+ #ui {
+     position: absolute;
+     top: 10px;
+     left: 10px;
+     color: #2F4F4F;
+     font-weight: bold;
+     font-size: 18px;
+     text-shadow: 1px 1px 2px white;
+ }
+
+ #startScreen,
+ #gameOverScreen,
+ #levelCompleteScreen {
+     position: absolute;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     background: rgba(0, 0, 0, 0.8);
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     color: white;
+     text-align: center;
+ }
+
+ #gameOverScreen,
+ #levelCompleteScreen {
+     display: none;
+ }
+
+ h1 {
+     color: #FFD700;
+     font-size: 36px;
+     margin-bottom: 20px;
+     text-shadow: 2px 2px 4px #000;
+ }
+
+ h2 {
+     color: #32CD32;
+     font-size: 28px;
+     margin-bottom: 15px;
+ }
+
+ button {
+     background: linear-gradient(45deg, #FF4500, #FF6347);
+     color: white;
+     border: none;
+     padding: 15px 30px;
+     font-size: 18px;
+     font-weight: bold;
+     border-radius: 25px;
+     cursor: pointer;
+     margin: 10px;
+     transition: all 0.3s;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+ }
+
+ button:hover {
+     transform: scale(1.1);
+     background: linear-gradient(45deg, #FF6347, #FF4500);
+ }
+
+ .controls {
+     background: rgba(255, 255, 255, 0.9);
+     padding: 15px;
+     border-radius: 10px;
+     margin: 20px 0;
+     color: #2F4F4F;
+ }
+
+ #mobileControls {
+     position: absolute;
+     bottom: 20px;
+     width: 100%;
+     display: none;
+     justify-content: space-around;
+     padding: 0 50px;
+ }
+
+ .mobile-btn {
+     width: 60px;
+     height: 60px;
+     background: rgba(255, 255, 255, 0.7);
+     border-radius: 50%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     font-size: 24px;
+     font-weight: bold;
+     user-select: none;
+     border: 3px solid #2F4F4F;
+ }
+
+ @media (max-width: 800px) {
+     #gameContainer {
+         width: 100vw;
+         height: 100vh;
+         border: none;
+         border-radius: 0;
+     }
+
+     #mobileControls {
+         display: flex;
+     }
+ }
